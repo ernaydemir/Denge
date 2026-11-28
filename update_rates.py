@@ -197,3 +197,5 @@ OUT.write_text(
 )
 
 print("Saved currencies:", list(rates.keys()))
+
+
