@@ -25,7 +25,7 @@ if key:
     try:
         today=datetime.datetime.now(ZoneInfo('Europe/Istanbul')).date()
         start=today-datetime.timedelta(days=180)
-        url='https://evds3.tcmb.gov.tr/igmevdsmis-dis/series=TP.MK.KUL.YTL-TP.MK.CUM.YTL&startDate='+start.strftime('%d-%m-%Y')+'&endDate='+today.strftime('%d-%m-%Y')+'&type=json'
+        url='https://evds3.tcmb.gov.tr/igmevdsms-dis/series=TP.MK.KUL.YTL-TP.MK.CUM.YTL&startDate='+start.strftime('%d-%m-%Y')+'&endDate='+today.strftime('%d-%m-%Y')+'&type=json'
         data=json.loads(get(url,{'key':key}))
         for row in data['items']:
             raw=row.get('Tarih','')
